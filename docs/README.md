@@ -8,5 +8,4 @@ TestImageCanvas is one of [Richèl Bilderbeek's testing tools](https://richelbil
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestImageCanvas)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
