@@ -8,7 +8,7 @@
 #pragma GCC diagnostic ignored "-Weffc++"
 #pragma GCC diagnostic ignored "-Wunused-local-typedefs"
 #include <boost/lexical_cast.hpp>
-#include <boost/scoped_ptr.hpp>
+#include <boost/shared_ptr.hpp>
 #include <QFile>
 
 #include "fileio.h"
@@ -23,7 +23,7 @@ int ribi::TestImageCanvasMenuDialog::ExecuteSpecific(const std::vector<std::stri
   Test();
   #endif
   const int argc = static_cast<int>(argv.size());
-  if (argc != 3 || argc != 4)
+  if (argc != 3 && argc != 4)
   {
     std::cout << GetHelp() << '\n';
     return 1;

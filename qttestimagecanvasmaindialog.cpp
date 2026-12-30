@@ -79,14 +79,12 @@ int ribi::QtTestImageCanvasMainDialog::GetNcols() const noexcept
 
 void ribi::QtTestImageCanvasMainDialog::on_box_color_system_currentIndexChanged(int )
 {
-  this->m_canvas.SetColorSystem(GetColorSystem());
-  //Should redraw automatically
+  on_button_image_clicked();
 }
 
 void ribi::QtTestImageCanvasMainDialog::on_box_coordinat_system_currentIndexChanged(int )
 {
-  this->m_canvas.SetCoordinatSystem(GetCoordinatSystem());
-  //Should redraw automatically
+  on_button_image_clicked();
 }
 
 #ifndef NDEBUG

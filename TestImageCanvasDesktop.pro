@@ -6,8 +6,9 @@ include(../RibiLibraries/GeneralDesktop.pri)
 #Specific for this application
 #Console
 include(../RibiClasses/CppCanvas/CppCanvas.pri)
-include(../RibiClasses/CppDotMatrix/CppDotMatrix.pri)
+include(../DotMatrix/DotMatrix.pri)
 include(../RibiClasses/CppImageCanvas/CppImageCanvas.pri)
+include(../RibiClasses/CppTestTimer/CppTestTimer.pri)
 include(../RibiClasses/CppTextCanvas/CppTextCanvas.pri)
 #Desktop
 include(../RibiClasses/CppQtCanvas/CppQtCanvas.pri)
